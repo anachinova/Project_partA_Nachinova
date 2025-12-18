@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Project_Nachinova/Project_partA_Nachinova.csproj" />
+  <Project Path="Project_partA.Tests/Project_partA.Tests.csproj" />
+</Solution>
